@@ -1,0 +1,40 @@
+{
+  "opId": 4,
+  "token": "CBMN2E3MPKNKIJL67JU46ZZBAAQMZEUIR7WTKZ76UC5MTXWLZZK5QMTR",
+  "name": "opLend-4",
+  "blockHeight": 65786842,
+  "chainId": 0,
+  "totalRewards": "20860431",
+  "decimals": 7,
+  "merkleRoot": "0xcbf1e3e8bff11171d4a956d0458ba9ab2850f5961c6150df1fd7e19bf279a585",
+  "claims": {
+    "GBCXBGRLRODWGAHBOJKV6ZMEXWPDMEEIOM3Q2MBSD2MXFH7XZ4YPSSLP": {
+      "amount": "912157",
+      "proof": [
+        "0x3a891005cb47644035e3ccd76fe8373dc7ddd55de09e19fd9cdb8c56fa911a1a",
+        "0x8e912c34e7d4ea43646ef28e8ddc69c76ab7ac3e555c35d69f230dd2c8998788"
+      ]
+    },
+    "GD4XPXMCZ6EDX4XJ7FUDJVKW6JZYPXV4TTGZINFP5EG6PFQTPCGQ3CH2": {
+      "amount": "13819540",
+      "proof": [
+        "0x3ce426187f6f6cbd5bbe0c5b71e855a5d34a2982d78a680d983fa9e92546a93d",
+        "0x8e912c34e7d4ea43646ef28e8ddc69c76ab7ac3e555c35d69f230dd2c8998788"
+      ]
+    },
+    "GAVY4XZYQPMPZD7CSP2HL776Z7Y67W7P4LYCL5Q3LB66CASIJ37MPHBH": {
+      "amount": "5902231",
+      "proof": [
+        "0x50a8c50e8852ab3809cec0260b37724207a734081cb0bac239269a5eb7ea3a24",
+        "0xd50e3125d46b3dbb6b748973a24c197a4804d612240c531670f6a54ea8a61603"
+      ]
+    },
+    "GC4EB74OJBDGKHXIYQWIAZD4QILSOXRC6JAOURWU6H364PSSRWL2UL7C": {
+      "amount": "226503",
+      "proof": [
+        "0xe7a73915da44cf13396253c0d6d8fe92ceed1713ada2c365b9e7abd09172c277",
+        "0xd50e3125d46b3dbb6b748973a24c197a4804d612240c531670f6a54ea8a61603"
+      ]
+    }
+  }
+}

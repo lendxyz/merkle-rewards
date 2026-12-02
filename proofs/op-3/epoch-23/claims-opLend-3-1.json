@@ -1,0 +1,58 @@
+{
+  "opId": 3,
+  "token": "0x030d3b11D0264cA487587A6f798057eE0832b420",
+  "name": "opLend-3",
+  "blockHeight": 26542913,
+  "chainId": 1,
+  "totalRewards": "884563621",
+  "decimals": 6,
+  "merkleRoot": "0xbd6354c78251608ecd2afd812a21b7eccb5688f85a96651de45a917fd04ac11b",
+  "claims": {
+    "0xCbcF88326c66355F47C03030D1bef6DcA2ba84b1": {
+      "amount": "19879",
+      "proof": [
+        "0x050104e159fed5d2c274cf4024ce5cd711ebc6870a614f5da8314c0112984576",
+        "0xc0f1341cc97ac0fc6d3921c9cf5d20a4bde6aa05578fb12095bb07d92a172676",
+        "0x920f0820370800cc1c8536e02272cbd96157c7304398798f79d39cdbf361809b"
+      ]
+    },
+    "0x5Ea84Ad53887CFc467D27e14B6F9EEb5a1C8a283": {
+      "amount": "180723",
+      "proof": [
+        "0xc536617c2f52755ce3b2b5f9d4f1ac1660618cf5dfc9290f2465940446d11f26",
+        "0xc0f1341cc97ac0fc6d3921c9cf5d20a4bde6aa05578fb12095bb07d92a172676",
+        "0x920f0820370800cc1c8536e02272cbd96157c7304398798f79d39cdbf361809b"
+      ]
+    },
+    "0x9A6Aba466BDbC13822B51eE004499348480D23cb": {
+      "amount": "884158704",
+      "proof": [
+        "0x16cf33ea0d25ad45aa09a0f08e3de0711a7d375510259ff105333d8bee1f3d1a",
+        "0x54666a6bc46b6013854b3e86a0bca88678a732ba5874d85e9d206e99e06d964f",
+        "0x920f0820370800cc1c8536e02272cbd96157c7304398798f79d39cdbf361809b"
+      ]
+    },
+    "0x0aEADbC3D64d638B949f3e6669ab7Ca7F6235721": {
+      "amount": "12379",
+      "proof": [
+        "0x8857552a52625699c6b78d23e1e4e2225c99067cfcb3b2214394183b856e01e1",
+        "0x54666a6bc46b6013854b3e86a0bca88678a732ba5874d85e9d206e99e06d964f",
+        "0x920f0820370800cc1c8536e02272cbd96157c7304398798f79d39cdbf361809b"
+      ]
+    },
+    "0x7De865445430E07ABf6De592857657B39a45E229": {
+      "amount": "191602",
+      "proof": [
+        "0x892ddab44932fc07e5049aa65cf3ed4fed2fd4b35be289d91de0e12ca5c2465f",
+        "0x8430c40faaf4f78a2d3598d9d277f446d0ccbc4cf6e9b514c7e5f4e13889d8f0"
+      ]
+    },
+    "0xAa4A3e407dB83491F47Bbc07856341D9FDdcF41d": {
+      "amount": "334",
+      "proof": [
+        "0xd94a35a71ad6be8608ca6ca9428fdaffc76c11d2743420046d90aab4dfc91eba",
+        "0x8430c40faaf4f78a2d3598d9d277f446d0ccbc4cf6e9b514c7e5f4e13889d8f0"
+      ]
+    }
+  }
+}
