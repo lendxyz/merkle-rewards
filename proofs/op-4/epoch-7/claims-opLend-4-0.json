@@ -1,0 +1,40 @@
+{
+  "opId": 4,
+  "token": "CBMN2E3MPKNKIJL67JU46ZZBAAQMZEUIR7WTKZ76UC5MTXWLZZK5QMTR",
+  "name": "opLend-4",
+  "blockHeight": 65906812,
+  "chainId": 0,
+  "totalRewards": "20830206",
+  "decimals": 7,
+  "merkleRoot": "0x4ac35e167ad6df86ddf5405df530382c1f7f8543672f880be7118a2517dc51fc",
+  "claims": {
+    "GBCXBGRLRODWGAHBOJKV6ZMEXWPDMEEIOM3Q2MBSD2MXFH7XZ4YPSSLP": {
+      "amount": "910835",
+      "proof": [
+        "0x9648d06287c97394c666cb270e810e3f466c4ca9bcd024b2e352b96087656ada",
+        "0x66e0ed3ba349635247494856ec31be9d7a5b03bff618fd199f7577bc1d56ef58"
+      ]
+    },
+    "GD4XPXMCZ6EDX4XJ7FUDJVKW6JZYPXV4TTGZINFP5EG6PFQTPCGQ3CH2": {
+      "amount": "13799517",
+      "proof": [
+        "0x8e3e26db290f44587cee2f272d797510b369cd601c5e4db4e0abd072e481eba3",
+        "0x66e0ed3ba349635247494856ec31be9d7a5b03bff618fd199f7577bc1d56ef58"
+      ]
+    },
+    "GAVY4XZYQPMPZD7CSP2HL776Z7Y67W7P4LYCL5Q3LB66CASIJ37MPHBH": {
+      "amount": "5893679",
+      "proof": [
+        "0x6ad13082519f507690ebf1b2e07ea4e3b29dba80910c6ed477abc8b955754f70",
+        "0x12d043c98ef31d99858e238afa04d1b0097a5ead9eaf4c29f498a3d949d8685b"
+      ]
+    },
+    "GC4EB74OJBDGKHXIYQWIAZD4QILSOXRC6JAOURWU6H364PSSRWL2UL7C": {
+      "amount": "226175",
+      "proof": [
+        "0x4874a884079266d5e2f8cf5f15a0e000170670ecb4143cf4999011441453b022",
+        "0x12d043c98ef31d99858e238afa04d1b0097a5ead9eaf4c29f498a3d949d8685b"
+      ]
+    }
+  }
+}

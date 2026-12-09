@@ -1,0 +1,67 @@
+{
+  "opId": 2,
+  "token": "0x35Aa0e6b72a57965EEF2Dde4025f2bC73FD3d6bE",
+  "name": "opLend-2",
+  "blockHeight": 26593117,
+  "chainId": 1,
+  "totalRewards": "595003659",
+  "decimals": 6,
+  "merkleRoot": "0xac98db5255b7207a7cc7ba376495e4a61365d949187a11c72c3891522b4dec35",
+  "claims": {
+    "0xCbcF88326c66355F47C03030D1bef6DcA2ba84b1": {
+      "amount": "22089",
+      "proof": [
+        "0x63cf90a2a5f5827ddecfd4de6e9205fd4574348ce81086b1378f8d1cac32aaaf",
+        "0x21cfd85c22ea890e756ef2c27e0b8f81ed7d611b332550be5d59a46d25432ac5",
+        "0x9692a1d62f8539db2d0fa118c5d6b48f598234ea8db178fe689eb0692593b202"
+      ]
+    },
+    "0x75DdF96f2174751Dc32898A0639e10923589Ef9F": {
+      "amount": "176794",
+      "proof": [
+        "0xf0fdab4d2b396ca78b83610b2a0b9eb8a6b8765840c3a79c0ee67c8859efa95e",
+        "0x21cfd85c22ea890e756ef2c27e0b8f81ed7d611b332550be5d59a46d25432ac5",
+        "0x9692a1d62f8539db2d0fa118c5d6b48f598234ea8db178fe689eb0692593b202"
+      ]
+    },
+    "0x6CeeBD6Fab270362E13CC00f68485EC6801eebee": {
+      "amount": "110279555",
+      "proof": [
+        "0x4d9af13a8da25e1e8261a18122a5ce3540c9ec9061353c5691f78632632519b6",
+        "0x25a8b5b7ec5340171a91aef0b3353b16632e3dcede3b3ed6137e5f0d2c5aa91d",
+        "0x9692a1d62f8539db2d0fa118c5d6b48f598234ea8db178fe689eb0692593b202"
+      ]
+    },
+    "0xb69E11aC1A8D8be559851253e617343aFF4d719e": {
+      "amount": "26026495",
+      "proof": [
+        "0xeef6ff522d12db2be61dc0e6edd12deb361c3089c319cdc66c8235e7784cfcea",
+        "0x25a8b5b7ec5340171a91aef0b3353b16632e3dcede3b3ed6137e5f0d2c5aa91d",
+        "0x9692a1d62f8539db2d0fa118c5d6b48f598234ea8db178fe689eb0692593b202"
+      ]
+    },
+    "0x38BCdAf39e1409c889c5D53e35b6Bcb8011130Ee": {
+      "amount": "1818552",
+      "proof": [
+        "0x27b455d5b5cd9abe0fcda9416aa1236f4e604f6bae9f31be90739801a949a0f9",
+        "0xe52c08bf562fc7252a8b29eb9f710be1658adfd411ab55e213293547ca24791a",
+        "0xeb5f5a958165633834000ea64c840adc6efb25c2f7ec74c99250ddea32af6160"
+      ]
+    },
+    "0xd01Cb6fD4B2487866083724A212d0617f615FbFe": {
+      "amount": "416600381",
+      "proof": [
+        "0x6d4c349b97eb7e03190e9ac7c36efe373a10dc1d8031a5b57b7323e2b347a4b1",
+        "0xe52c08bf562fc7252a8b29eb9f710be1658adfd411ab55e213293547ca24791a",
+        "0xeb5f5a958165633834000ea64c840adc6efb25c2f7ec74c99250ddea32af6160"
+      ]
+    },
+    "0x609D14A26CE2478dac1efDba9cdeF5F99621a229": {
+      "amount": "40079793",
+      "proof": [
+        "0x96d030412fa7af01f822168b7679cee1fbc97c2de2a0ddd0f9b4b8c6e13d4755",
+        "0xeb5f5a958165633834000ea64c840adc6efb25c2f7ec74c99250ddea32af6160"
+      ]
+    }
+  }
+}

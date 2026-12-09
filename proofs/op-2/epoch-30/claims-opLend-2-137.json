@@ -1,0 +1,16 @@
+{
+  "opId": 2,
+  "token": "0x1D46f61a04eB3fEc5A9B9A8afaB01fF52e6dDbB6",
+  "name": "opLend-2",
+  "blockHeight": 98746478,
+  "chainId": 137,
+  "totalRewards": "16551551",
+  "decimals": 6,
+  "merkleRoot": "0xcb38eff5040cffb4d58931da9eab73b2cfa84bf8f76d9f7517d85a901655b243",
+  "claims": {
+    "0x8a8768D3B40C3c9171Fb4588d4ae0C6cE1e0A493": {
+      "amount": "16551551",
+      "proof": []
+    }
+  }
+}
